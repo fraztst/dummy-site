@@ -1,0 +1,16 @@
+body {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: Georgia, serif;
+  color: #3b2a20;
+  background: #fbf6ef;
+}
+
+h1 {
+  color: #7a4a2b;
+}
+
+li {
+  margin-bottom: 8px;
+}
